@@ -196,10 +196,10 @@ body.cc.ed,body.cc.ed *{cursor:auto!important}body.ed #cur{display:none}.rv.in{o
 <div id="cur" aria-hidden="true"></div>
 <div id="pv" aria-hidden="true"><div class="art v1"><div class="s1"></div><div class="s2"></div></div></div><div id="toast" role="status"></div>
 <nav aria-label="Main"><a class="lg serif" href="#hero">Araf</a><span class="cs lbl" aria-hidden="true"><b id="cn">00</b><span id="ct2">Intro</span></span><i id="pg"></i>
-<ul class="lbl"><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul class="lbl"><li><a href="#work">Work</a></li><li><a href="#sites">Sites</a></li><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="mb lbl" id="mo" aria-expanded="false" aria-controls="menu">Menu +</button></nav>
 <div id="menu" class="serif" role="dialog" aria-label="Menu"><button class="lbl" id="mc">Close ×</button>
-<a href="#work">Work</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></div>
+<a href="#work">Work</a><a href="#sites">Sites</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></div>
 
 <main>
 <section id="hero">
@@ -215,6 +215,13 @@ body.cc.ed,body.cc.ed *{cursor:auto!important}body.ed #cur{display:none}.rv.in{o
 <div class="flt lbl" role="group" aria-label="Filter works"></div></div>
 <div id="grid"></div></section>
 
+<section id="sites" style="padding-top:0"><div class="sh"><div><span class="lbl" style="color:var(--red)">02 — Web design</span><h2 class="serif">Sample websites</h2></div><p class="meta" style="max-width:260px">Live concept sites. Each opens in a new tab.</p></div>
+<ul class="ex">
+<li><a href="https://nova-tech-landing-virid.vercel.app" target="_blank" rel="noopener" style="display:contents"><span class="serif" style="font-size:28px">01</span><h3 class="serif">Nova Tech</h3><p>Tech landing page ↗</p></a></li>
+<li><a href="https://ember-thyme-food.vercel.app/#story" target="_blank" rel="noopener" style="display:contents"><span class="serif" style="font-size:28px">02</span><h3 class="serif">Ember &amp; Thyme</h3><p>Food website ↗</p></a></li>
+<li><a href="https://travel-ochre-ten.vercel.app/" target="_blank" rel="noopener" style="display:contents"><span class="serif" style="font-size:28px">03</span><h3 class="serif">Wanderlust</h3><p>Travel website ↗</p></a></li>
+<li><a href="https://uno-fun-amber.vercel.app/" target="_blank" rel="noopener" style="display:contents"><span class="serif" style="font-size:28px">04</span><h3 class="serif">Uno Fun</h3><p>Game website ↗</p></a></li>
+<li><a href="https://mct-gold.vercel.app/" target="_blank" rel="noopener" style="display:contents"><span class="serif" style="font-size:28px">05</span><h3 class="serif">MCT Department</h3><p>Department website ↗</p></a></li></ul></section>
 <div class="mq" aria-hidden="true"><div class="mt serif" id="mt"></div></div>
 <section id="d3"><span class="lbl" style="color:var(--taupe)">Discipline</span><h2 class="serif">Three dimensions</h2>
 <div class="d3g"><div class="big" data-ph="3D"><div class="art v2" data-slot="d3-0"><div class="s1"></div><div class="s2"></div><span class="ph">3D HERO / REPLACE IMAGE</span></div></div>
@@ -356,7 +363,7 @@ addEventListener('click',e=>{if(!document.body.classList.contains('ed'))return;c
 addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==='e'){e.preventDefault();ed(!document.body.classList.contains('ed'))}});
 addEventListener('hashchange',()=>{if(location.hash==='#edit')ed(true)});if(location.hash==='#edit')ed(true);
 /* header behaviour */
-const nv=$('nav'),SEC=[['hero','Intro'],['work','Selected works'],['d3','Three dimensions'],['about','About'],['expertise','What I do'],['process','Process'],['contact','Contact']];
+const nv=$('nav'),SEC=[['hero','Intro'],['work','Selected works'],['sites','Sample sites'],['d3','Three dimensions'],['about','About'],['expertise','What I do'],['process','Process'],['contact','Contact']];
 let ly=0;const hdr=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
 let k=0;SEC.forEach(([id],i)=>{if($('#'+id).getBoundingClientRect().top<=60)k=i});
 $('#cn').textContent=String(k).padStart(2,'0');$('#ct2').textContent=SEC[k][1];
